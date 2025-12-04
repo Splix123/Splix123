@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Moritz and I'm a passiionate Business Information Technology from Germany</p>
+<p align="left">My name is Moritz and I'm a passionate Business Information Technology student from germany</p>
 
 ###
 
@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Creating bugs since 2021<br>📚 I'm currently learning Svelte<br>🎯 Currently workin on my portfolio website</p>
+<p align="left">✨ Creating bugs since 2021<br>📚 I'm currently learning Svelte<br>🎯 And Currently working on my portfolio website</p>
 
 ###
 
