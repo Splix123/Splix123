@@ -58,6 +58,9 @@
   <a href="https://www.linkedin.com/in/moritzruehm/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo"  />
   </a>
+  <a href="https://soundcloud.com/moglifast" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Soundcloud&logo=soundcloud&label=&color=FF5500&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="soundcloud logo"  />
+  </a>
   <a href="https://www.youtube.com/@Mogli-music" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="youtube logo"  />
   </a>
