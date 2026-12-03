@@ -14,7 +14,7 @@
 
 ###
 
-<h2 align="left">The platforms i know and use are</h2>
+<h2 align="left">Platforms IU know and use</h2>
 
 ###
 
